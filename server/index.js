@@ -5,7 +5,7 @@ const cors = require('cors');
 
 // Cria uma instância do aplicativo Express
 const app = express();
-const port = 3001; // Porta em que o servidor irá rodar
+const port = 8083; // Porta em que o servidor irá rodar
 
 // Habilita o uso de CORS para permitir requisições do frontend
 app.use(cors());
